@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERTRA — Portafolio de Servicios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="portafolio.css">
+</head>
+<body>
+
+    <!-- ══════════════════════════════════════
+         SIDEBAR NAV
+    ══════════════════════════════════════ -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <a href="index.html" class="sidebar-logo">
+                <span class="logo-mark">S</span>
+                <div class="logo-text">
+                    <span class="logo-name">SERTRA</span>
+                    <span class="logo-sub">Portafolio</span>
+                </div>
+            </a>
+        </div>
+
+        <nav class="sidebar-nav">
+            <div class="nav-group">
+                <span class="nav-group-label">Proyectos</span>
+                <a href="#finalizados" class="nav-item active" data-section="finalizados">
+                    <span class="nav-num">01</span>
+                    <span class="nav-label">Proyectos Finalizados</span>
+                    <span class="nav-dot"></span>
+                </a>
+                <a href="#independientes" class="nav-item" data-section="independientes">
+                    <span class="nav-num">02</span>
+                    <span class="nav-label">Proyectos Independientes</span>
+                    <span class="nav-dot"></span>
+                </a>
+                <a href="#municipales" class="nav-item" data-section="municipales">
+                    <span class="nav-num">03</span>
+                    <span class="nav-label">Proyectos Municipales</span>
+                    <span class="nav-dot"></span>
+                </a>
+            </div>
+            <div class="nav-group">
+                <span class="nav-group-label">Servicios</span>
+                <a href="#construccion" class="nav-item" data-section="construccion">
+                    <span class="nav-num">04</span>
+                    <span class="nav-label">Servicio de Construcción</span>
+                    <span class="nav-dot"></span>
+                </a>
+                <a href="#transporte" class="nav-item" data-section="transporte">
+                    <span class="nav-num">05</span>
+                    <span class="nav-label">Transporte y Maquinaria</span>
+                    <span class="nav-dot"></span>
+                </a>
+                <a href="#arquitectura" class="nav-item" data-section="arquitectura">
+                    <span class="nav-num">06</span>
+                    <span class="nav-label">Arquitectura e Ingeniería</span>
+                    <span class="nav-dot"></span>
+                </a>
+            </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="index.html" class="back-link">
+                <i class="fa-solid fa-arrow-left"></i> Volver al inicio
+            </a>
+        </div>
+    </aside>
+
+    <!-- Mobile top bar -->
+    <header class="mobile-header">
+        <a href="index.html" class="mobile-logo">SERTRA</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Mobile nav drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <nav class="mobile-nav">
+            <span class="nav-group-label">Proyectos</span>
+            <a href="#finalizados" class="mobile-nav-item">01 — Proyectos Finalizados</a>
+            <a href="#independientes" class="mobile-nav-item">02 — Proyectos Independientes</a>
+            <a href="#municipales" class="mobile-nav-item">03 — Proyectos Municipales</a>
+            <span class="nav-group-label" style="margin-top:1rem">Servicios</span>
+            <a href="#construccion" class="mobile-nav-item">04 — Servicio de Construcción</a>
+            <a href="#transporte" class="mobile-nav-item">05 — Transporte y Maquinaria</a>
+            <a href="#arquitectura" class="mobile-nav-item">06 — Arquitectura e Ingeniería</a>
+        </nav>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         MAIN CONTENT
+    ══════════════════════════════════════ -->
+    <main class="main-content" id="mainContent">
+
+        <!-- ── HERO STRIP ── -->
+        <div class="page-hero">
+            <div class="page-hero-inner">
+                <span class="page-hero-tag">Catálogo completo</span>
+                <h1>Proyectos <em>&amp;</em> Servicios</h1>
+                <p>Explora cada categoría de nuestra oferta. Haz clic en cualquier sección del menú lateral para navegar directamente.</p>
+            </div>
+            <div class="page-hero-bar">
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span class="progress-label" id="progressLabel">01 / 06</span>
+            </div>
+        </div>
+
+        <!-- ══════════════════════
+             SECCIÓN 01 — FINALIZADOS
+        ══════════════════════ -->
+        <section id="finalizados" class="content-section" data-color="finalizados">
+            <div class="section-tag">
+                <span class="tag-num">01</span>
+                <span class="tag-line"></span>
+                <span class="tag-cat">Proyectos</span>
+            </div>
+
+            <div class="section-body">
+                <header class="section-header">
+                    <h2 class="section-title">Proyectos<br><em>Finalizados</em></h2>
+                    <p class="section-lead">Obras completadas con los más altos estándares de calidad, puntualidad y eficiencia. Cada proyecto refleja nuestro compromiso de entregar resultados duraderos.</p>
+                </header>
+
+                <!-- Media grid -->
+                <div class="media-grid media-grid--4">
+                    <div class="media-placeholder" data-label="Foto principal del proyecto">
+                        <div class="placeholder-inner">
+                            <i class="fa-regular fa-image"></i>
+                            <span>Imagen principal</span>
+                            <small>Reemplaza con &lt;img src="..."&gt;</small>
+                        </div>
+                    </div>
+                    <div class="media-placeholder" data-label="Vista de avance">
+                        <div class="placeholder-inner">
+                            <i class="fa-regular fa-image"></i>
+                            <span>Vista de avance</span>
+                            <small>Reemplaza con &lt;img src="..."&gt;</small>
+                        </div>
+                    </div>
+                    <div class="media-placeholder" data-label="Resultado final">
+                        <div class="placeholder-inner">
+                            <i class="fa-regular fa-image"></i>
+                            <span>Resultado final</span>
+                            <small>Reemplaza con &lt;img src="..."&gt;</small>
+                        </div>
+                    </div>
+                    <div class="media-placeholder" data-label="Detalle de obra">
+                        <div class="placeholder-inner">
+                            <i class="fa-regular fa-image"></i>
+                            <span>Detalle de obra</span>
+                            <small>Reemplaza con &lt;img src="..."&gt;</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project cards -->
+                <div class="project-list">
+                    <div class="project-item">
+                        <div class="project-thumb media-placeholder media-placeholder--sm">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-year">2023</span>
+                            <h3>Nombre del proyecto</h3>
+                            <p>Descripción breve del proyecto finalizado. Alcance, ubicación y resultado.</p>
+                            <div class="project-tags">
+                                <span class="tag">Movimiento de tierras</span>
+                                <span class="tag">Vialidad</span>
+                            </div>
+                        </div>
+                        <div class="project-status status--done">Finalizado</div>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-thumb media-placeholder media-placeholder--sm">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-year">2022</span>
+                            <h3>Nombre del proyecto</h3>
+                            <p>Descripción breve del proyecto finalizado. Alcance, ubicación y resultado.</p>
+                            <div class="project-tags">
+                                <span class="tag">Infraestructura</span>
+                                <span class="tag">Construcción</span>
+                            </div>
+                        </div>
+                        <div class="project-status status--done">Finalizado</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════
+             SECCIÓN 02 — INDEPENDIENTES
+        ══════════════════════ -->
+        <section id="independientes" class="content-section" data-color="independientes">
+            <div class="section-tag">
+                <span class="tag-num">02</span>
+                <span class="tag-line"></span>
+                <span class="tag-cat">Proyectos</span>
+            </div>
+
+            <div class="section-body">
+                <header class="section-header">
+                    <h2 class="section-title">Proyectos<br><em>Independientes</em></h2>
+                    <p class="section-lead">Trabajos ejecutados para empresas privadas y desarrolladores individuales, adaptados a cada cliente con soluciones a la medida.</p>
+                </header>
+
+                <!-- Featured media -->
+                <div class="media-feature">
+                    <div class="media-placeholder media-placeholder--wide" data-label="Imagen destacada del proyecto">
+                        <div class="placeholder-inner">
+                            <i class="fa-regular fa-image"></i>
+                            <span>Imagen destacada</span>
+                            <small>Reemplaza con &lt;img src="..." alt="..."&gt;</small>
+                        </div>
+                    </div>
+                    <div class="feature-sidebar">
+                        <div class="media-placeholder" data-label="Foto secundaria A">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i><span>Foto A</span></div>
+                        </div>
+                        <div class="media-placeholder" data-label="Foto secundaria B">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i><span>Foto B</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-list">
+                    <div class="project-item">
+                        <div class="project-thumb media-placeholder media-placeholder--sm">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-year">2024</span>
+                            <h3>Nombre del proyecto</h3>
+                            <p>Descripción del proyecto independiente. Cliente privado, tipo de obra y entregables.</p>
+                            <div class="project-tags">
+                                <span class="tag">Privado</span>
+                                <span class="tag">Residencial</span>
+                            </div>
+                        </div>
+                        <div class="project-status status--progress">En curso</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════
+             SECCIÓN 03 — MUNICIPALES
+        ══════════════════════ -->
+        <section id="municipales" class="content-section" data-color="municipales">
+            <div class="section-tag">
+                <span class="tag-num">03</span>
+                <span class="tag-line"></span>
+                <span class="tag-cat">Proyectos</span>
+            </div>
+
+            <div class="section-body">
+                <header class="section-header">
+                    <h2 class="section-title">Proyectos<br><em>Municipales</em></h2>
+                    <p class="section-lead">Obras de infraestructura pública en colaboración con municipalidades, de alto impacto para comunidades guatemaltecas.</p>
+                </header>
+
+                <!-- Map/media banner -->
+                <div class="media-banner">
+                    <div class="media-placeholder media-placeholder--banner" data-label="Mapa o imagen panorámica del proyecto municipal">
+                        <div class="placeholder-inner">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Imagen panorámica / Mapa de ubicación</span>
+                            <small>Reemplaza con &lt;img src="..."&gt; o embed de mapa</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="media-grid media-grid--3">
+                    <div class="media-placeholder" data-label="Foto obra 1">
+                        <div class="placeholder-inner"><i class="fa-regular fa-image"></i><span>Obra 1</span></div>
+                    </div>
+                    <div class="media-placeholder" data-label="Foto obra 2">
+                        <div class="placeholder-inner"><i class="fa-regular fa-image"></i><span>Obra 2</span></div>
+                    </div>
+                    <div class="media-placeholder" data-label="Foto obra 3">
+                        <div class="placeholder-inner"><i class="fa-regular fa-image"></i><span>Obra 3</span></div>
+                    </div>
+                </div>
+
+                <div class="project-list">
+                    <div class="project-item">
+                        <div class="project-thumb media-placeholder media-placeholder--sm">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-year">2023</span>
+                            <h3>Proyecto vial municipal</h3>
+                            <p>Pavimentación y mejoramiento de vías en colaboración con la municipalidad local.</p>
+                            <div class="project-tags">
+                                <span class="tag">Municipal</span>
+                                <span class="tag">Vialidad</span>
+                            </div>
+                        </div>
+                        <div class="project-status status--done">Finalizado</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════
+             SECCIÓN 04 — CONSTRUCCIÓN
+        ══════════════════════ -->
+        <section id="construccion" class="content-section" data-color="construccion">
+            <div class="section-tag">
+                <span class="tag-num">04</span>
+                <span class="tag-line"></span>
+                <span class="tag-cat">Servicios</span>
+            </div>
+
+            <div class="section-body">
+                <header class="section-header">
+                    <h2 class="section-title">Servicio de<br><em>Construcción</em></h2>
+                    <p class="section-lead">Soluciones integrales de construcción civil — desde movimiento de tierras hasta acabados finales — con personal certificado y equipos de vanguardia.</p>
+                </header>
+
+                <!-- Service hero image -->
+                <div class="service-hero-media">
+                    <div class="media-placeholder media-placeholder--service" data-label="Imagen principal del servicio de construcción">
+                        <div class="placeholder-inner">
+                            <i class="fa-solid fa-hard-hat"></i>
+                            <span>Imagen del servicio</span>
+                            <small>Reemplaza con &lt;img src="Servicios.jpg" alt="Servicio de Construcción"&gt;</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service details -->
+                <div class="service-detail-grid">
+                    <div class="service-detail-item">
+                        <div class="sdi-icon"><i class="fa-solid fa-trowel-bricks"></i></div>
+                        <h4>Cimentaciones</h4>
+                        <p>Diseño y ejecución de bases y cimentaciones para todo tipo de estructura.</p>
+                        <div class="sdi-media media-placeholder media-placeholder--xs">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i></div>
+                        </div>
+                    </div>
+                    <div class="service-detail-item">
+                        <div class="sdi-icon"><i class="fa-solid fa-road"></i></div>
+                        <h4>Movimiento de Tierras</h4>
+                        <p>Excavación, nivelación y compactación con maquinaria de precisión.</p>
+                        <div class="sdi-media media-placeholder media-placeholder--xs">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i></div>
+                        </div>
+                    </div>
+                    <div class="service-detail-item">
+                        <div class="sdi-icon"><i class="fa-solid fa-pipe-circle-check"></i></div>
+                        <h4>Instalaciones</h4>
+                        <p>Redes de agua, drenaje y servicios integrados en la construcción.</p>
+                        <div class="sdi-media media-placeholder media-placeholder--xs">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i></div>
+                        </div>
+                    </div>
+                    <div class="service-detail-item">
+                        <div class="sdi-icon"><i class="fa-solid fa-building"></i></div>
+                        <h4>Estructura y Acabados</h4>
+                        <p>Construcción estructural completa con acabados de alta calidad.</p>
+                        <div class="sdi-media media-placeholder media-placeholder--xs">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════
+             SECCIÓN 05 — TRANSPORTE
+        ══════════════════════ -->
+        <section id="transporte" class="content-section" data-color="transporte">
+            <div class="section-tag">
+                <span class="tag-num">05</span>
+                <span class="tag-line"></span>
+                <span class="tag-cat">Servicios</span>
+            </div>
+
+            <div class="section-body">
+                <header class="section-header">
+                    <h2 class="section-title">Transporte y<br><em>Maquinaria</em></h2>
+                    <p class="section-lead">Flota de vehículos pesados y maquinaria especializada disponibles para proyectos de cualquier magnitud en todo Guatemala.</p>
+                </header>
+
+                <!-- Fleet grid -->
+                <div class="fleet-grid">
+                    <div class="fleet-item">
+                        <div class="fleet-media media-placeholder" data-label="Foto excavadora">
+                            <div class="placeholder-inner">
+                                <i class="fa-regular fa-image"></i>
+                                <span>Excavadora</span>
+                                <small>Reemplaza con &lt;img src="Maquina-2.jpg"&gt;</small>
+                            </div>
+                        </div>
+                        <div class="fleet-info">
+                            <h4>Excavadoras</h4>
+                            <p>Equipos de excavación de alta potencia para movimiento de tierra.</p>
+                            <span class="fleet-badge">Disponible</span>
+                        </div>
+                    </div>
+                    <div class="fleet-item">
+                        <div class="fleet-media media-placeholder" data-label="Foto cargador frontal">
+                            <div class="placeholder-inner">
+                                <i class="fa-regular fa-image"></i>
+                                <span>Cargador Frontal</span>
+                                <small>Reemplaza con &lt;img src="Maquinaria-3.jpg"&gt;</small>
+                            </div>
+                        </div>
+                        <div class="fleet-info">
+                            <h4>Cargadores Frontales</h4>
+                            <p>Cargadores de ruedas para material granular y obras viales.</p>
+                            <span class="fleet-badge">Disponible</span>
+                        </div>
+                    </div>
+                    <div class="fleet-item">
+                        <div class="fleet-media media-placeholder" data-label="Foto camión volquete">
+                            <div class="placeholder-inner">
+                                <i class="fa-regular fa-image"></i>
+                                <span>Camiones Volquete</span>
+                                <small>Reemplaza con &lt;img src="..."&gt;</small>
+                            </div>
+                        </div>
+                        <div class="fleet-info">
+                            <h4>Camiones Volquete</h4>
+                            <p>Flota de camiones para transporte de materiales a granel.</p>
+                            <span class="fleet-badge">Disponible</span>
+                        </div>
+                    </div>
+                    <div class="fleet-item">
+                        <div class="fleet-media media-placeholder" data-label="Foto maquinaria especializada">
+                            <div class="placeholder-inner">
+                                <i class="fa-regular fa-image"></i>
+                                <span>Maquinaria Especializada</span>
+                                <small>Reemplaza con &lt;img src="Maquinaria-4.jpg"&gt;</small>
+                            </div>
+                        </div>
+                        <div class="fleet-info">
+                            <h4>Maquinaria Especializada</h4>
+                            <p>Equipos específicos para obras de mayor complejidad técnica.</p>
+                            <span class="fleet-badge">Disponible</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════
+             SECCIÓN 06 — ARQUITECTURA
+        ══════════════════════ -->
+        <section id="arquitectura" class="content-section" data-color="arquitectura">
+            <div class="section-tag">
+                <span class="tag-num">06</span>
+                <span class="tag-line"></span>
+                <span class="tag-cat">Servicios</span>
+            </div>
+
+            <div class="section-body">
+                <header class="section-header">
+                    <h2 class="section-title">Arquitectura e<br><em>Ingeniería</em></h2>
+                    <p class="section-lead">Diseño, planificación y supervisión técnica de proyectos de infraestructura civil, con ingenieros y arquitectos certificados.</p>
+                </header>
+
+                <!-- Blueprint-style media layout -->
+                <div class="blueprint-grid">
+                    <div class="media-placeholder media-placeholder--blueprint-main" data-label="Plano o render arquitectónico principal">
+                        <div class="placeholder-inner">
+                            <i class="fa-solid fa-drafting-compass"></i>
+                            <span>Plano / Render principal</span>
+                            <small>Reemplaza con &lt;img src="..."&gt;</small>
+                        </div>
+                    </div>
+                    <div class="blueprint-side">
+                        <div class="media-placeholder media-placeholder--blueprint-sm" data-label="Plano secundario A">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i><span>Detalle A</span></div>
+                        </div>
+                        <div class="media-placeholder media-placeholder--blueprint-sm" data-label="Plano secundario B">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i><span>Detalle B</span></div>
+                        </div>
+                        <div class="media-placeholder media-placeholder--blueprint-sm" data-label="Plano secundario C">
+                            <div class="placeholder-inner"><i class="fa-regular fa-image"></i><span>Detalle C</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services list -->
+                <div class="arch-services">
+                    <div class="arch-service-item">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        <div>
+                            <h4>Diseño Arquitectónico</h4>
+                            <p>Planos, renders y memoria descriptiva para toda clase de obra.</p>
+                        </div>
+                    </div>
+                    <div class="arch-service-item">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                        <div>
+                            <h4>Supervisión de Obra</h4>
+                            <p>Control de calidad y seguimiento técnico en campo durante la ejecución.</p>
+                        </div>
+                    </div>
+                    <div class="arch-service-item">
+                        <i class="fa-solid fa-file-contract"></i>
+                        <div>
+                            <h4>Gestión de Permisos</h4>
+                            <p>Trámites y licencias de construcción ante municipalidades y entidades.</p>
+                        </div>
+                    </div>
+                    <div class="arch-service-item">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <div>
+                            <h4>Presupuestación</h4>
+                            <p>Estimación detallada de costos, cronogramas y análisis de factibilidad.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA final -->
+        <div class="page-cta">
+            <div class="page-cta-inner">
+                <h2>¿Tienes un proyecto en mente?</h2>
+                <p>Contáctanos y uno de nuestros especialistas te atenderá a la brevedad.</p>
+                <a href="index.html#contactos" class="btn-cta">
+                    Contactar ahora <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+    </main><!-- /main-content -->
+
+    <script src="portafolio.js"></script>
+</body>
+</html>
